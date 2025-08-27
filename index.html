@@ -3,18 +3,106 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Portfolio - Leonardo Chiari</title>
+  <title>Leonardo Chiari · Data Portfolio</title>
+  <meta name="description" content="Portfolio of Leonardo Chiari - Aspiring Data Analyst / Junior Data Scientist">
+  <style>
+    :root{--w:920px}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:var(--w);margin:0 auto;padding:24px;line-height:1.6;background:#fafafa}
+    header{margin-bottom:28px}
+    h1{font-size:2rem;margin:0 0 6px}
+    h2{margin:22px 0 10px}
+    .muted{color:#555}
+    .pill{display:inline-block;border:1px solid #ddd;border-radius:999px;padding:4px 10px;margin:6px 8px 0 0;font-size:.9rem}
+    .card{background:#fff;border:1px solid #e5e5e5;border-radius:16px;padding:18px;margin:14px 0}
+    img{max-width:100%;border-radius:12px;margin-top:8px}
+    a{color:#0366d6;text-decoration:none}
+    footer{margin:36px 0 12px;color:#666;font-size:.9rem}
+    ul.tight li{margin-bottom:6px}
+  </style>
 </head>
 <body>
-  <h1>Leonardo Chiari</h1>
-  <h2>Aspiring Data Analyst / Junior Data Scientist</h2>
+  <!-- ========== HOME / INTRODUCTION ========== -->
+  <header>
+    <h1>Leonardo Chiari</h1>
+    <div class="muted">Aspiring Data Analyst / Junior Data Scientist</div>
+    <div>
+      <a href="mailto:leo.chiari00@gmail.com">leo.chiari00@gmail.com</a> ·
+      <a href="https://www.linkedin.com/in/leonardo-chiari-1a5b652a3" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/leochiari00" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="Resume.pdf" target="_blank" rel="noopener">Download résumé (PDF)</a>
+    </div>
+    <div>
+      <span class="pill">Python</span><span class="pill">SQL</span><span class="pill">Pandas</span><span class="pill">Machine Learning</span>
+    </div>
+  </header>
 
-  <h3>About Me</h3>
-  <p>
-    I am an aspiring Data Analyst with experience in Python, SQL, and Machine Learning.  
-    I enjoy transforming data into actionable insights and building data-driven solutions.  
-    In my capstone project, I developed a predictive model that achieved strong results.  
-    I am seeking an entry-level opportunity to grow professionally and contribute to analytical projects.
-  </p>
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am an aspiring Data Analyst with experience in Python, SQL, and Machine Learning.
+      I enjoy transforming data into actionable insights and building data-driven solutions.
+      In my capstone project, I developed a predictive model that achieved strong results.
+      I am seeking an entry-level opportunity to grow professionally and contribute to analytical projects.
+    </p>
+  </section>
+
+  <!-- ========== CAPSTONE PROJECT ========== -->
+  <section id="capstone">
+    <h2>Capstone Project</h2>
+    <div class="card">
+      <h3>DataScienceCapstonePresentation – Leonardo Chiari</h3>
+      <p><strong>Abstract:</strong>
+        This project analyzes SpaceX launch data to identify the factors that influence mission success.
+        Data were collected via the SpaceX REST API and web scraping, then cleaned and transformed.
+        EDA, SQL analysis, interactive maps, and dashboards were used to explore patterns. Several classification models were tested.
+      </p>
+
+      <p><strong>Source code (repository):</strong>
+        <a href="https://github.com/leochiari00/Leonardo-Chiari/tree/main" target="_blank" rel="noopener">Repository on GitHub</a>
+      </p>
+
+      <p><strong>Live notebook:</strong>
+        <a href="https://github.com/leochiari00/Leonardo-Chiari/blob/main/SpaceX_Machine%20Learning%20Prediction_Part_5.ipynb" target="_blank" rel="noopener">SpaceX_Machine Learning Prediction_Part_5.ipynb</a>
+      </p>
+
+      <p><strong>Capstone slides (PDF):</strong>
+        <a href="DataScienceCapstonePresentation-LeonardoChiari.pdf" target="_blank" rel="noopener">View Capstone Presentation</a>
+      </p>
+
+      <p><strong>Key findings:</strong></p>
+      <ul class="tight">
+        <li>End-to-end pipeline: API + web scraping → cleaning/wrangling → EDA/SQL → interactive maps/dashboards.</li>
+        <li>Logistic Regression reached 83.3% accuracy; SVM and KNN also performed well after tuning.</li>
+        <li>Orbit type, payload, and launch site were significant drivers of success patterns.</li>
+      </ul>
+
+      <img src="screenshot1.png" alt="Capstone project screenshot for Leonardo Chiari" />
+    </div>
+
+    <!-- Other notebooks (optional) -->
+    <div class="card">
+      <h3>Additional Notebooks</h3>
+      <ul class="tight">
+        <li><a href="https://github.com/leochiari00/Leonardo-Chiari/blob/main/edadataviz.ipynb" target="_blank" rel="noopener">edadataviz.ipynb</a></li>
+        <li><a href="https://github.com/leochiari00/Leonardo-Chiari/blob/main/jupyter-labs-eda-sql-coursera_sqllite.ipynb" target="_blank" rel="noopener">jupyter-labs-eda-sql-coursera_sqllite.ipynb</a></li>
+        <li><a href="https://github.com/leochiari00/Leonardo-Chiari/blob/main/jupyter-labs-spacex-data-collection-api.ipynb" target="_blank" rel="noopener">jupyter-labs-spacex-data-collection-api.ipynb</a></li>
+        <li><a href="https://github.com/leochiari00/Leonardo-Chiari/blob/main/jupyter-labs-webscraping.ipynb" target="_blank" rel="noopener">jupyter-labs-webscraping.ipynb</a></li>
+        <li><a href="https://github.com/leochiari00/Leonardo-Chiari/blob/main/lab-jupyter-launch-site-location-v2.ipynb" target="_blank" rel="noopener">lab-jupyter-launch-site-location-v2.ipynb</a></li>
+        <li><a href="https://github.com/leochiari00/Leonardo-Chiari/blob/main/labs-jupyter-spacex-Data%20wrangling.ipynb" target="_blank" rel="noopener">labs-jupyter-spacex-Data wrangling.ipynb</a></li>
+      </ul>
+      <p class="muted">Also included: <code>spacex-dash-app.py</code>.</p>
+    </div>
+  </section>
+
+  <!-- ========== RÉSUMÉ ========== -->
+  <section id="resume">
+    <h2>Résumé</h2>
+    <p>
+      <a href="Resume.pdf" target="_blank" rel="noopener">Download my résumé (PDF)</a>
+    </p>
+  </section>
+
+  <footer>© 2025 Leonardo Chiari</footer>
 </body>
 </html>
